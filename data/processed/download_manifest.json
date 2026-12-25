@@ -1,0 +1,35 @@
+{
+    "source": "Yahoo Finance",
+    "period": "5y",
+    "interval": "1d",
+    "downloaded_at": "2026-12-25T05:53:01.752184+00:00",
+    "assets": {
+        "TCS.NS": {
+            "company": "Tata Consultancy Services",
+            "status": "success",
+            "rows": 1236,
+            "file": "data/raw/TCS_NS.csv"
+        },
+        "INFY.NS": {
+            "company": "Infosys",
+            "status": "success",
+            "rows": 1236,
+            "file": "data/raw/INFY_NS.csv"
+        },
+        "ITC.NS": {
+            "company": "ITC Limited",
+            "status": "success",
+            "rows": 1236,
+            "file": "data/raw/ITC_NS.csv"
+        },
+        "HDFCBANK.NS": {
+            "company": "HDFC Bank",
+            "status": "success",
+            "rows": 1236,
+            "file": "data/raw/HDFCBANK_NS.csv"
+        }
+    },
+    "total_rows": 4944,
+    "successful_assets": 4,
+    "failed_assets": 0
+}
